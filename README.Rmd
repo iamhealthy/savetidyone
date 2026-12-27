@@ -9,6 +9,8 @@ knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>",
   fig.align = "center",
+  dpi = 300,
+  fig.width = 5,
   fig.eight = 2.5,
   fig.path = "man/figures/README-",
   out.width = "100%"
@@ -51,7 +53,7 @@ fs::dir_create(path_tempdir_ptP)
 
 p1 |> 
   save_plot_ptP(
-    filename_without_ext = paste0(path_tempdir_ptP, "\\p1")
+    filename_without_ext = file.path(path_tempdir_ptP, "p1")
   )
 
 p2 <- p1 |> 
@@ -59,7 +61,7 @@ p2 <- p1 |>
 
 patchwork::wrap_plots(p1, p2) |> 
   save_plot_ptP(
-    filename_without_ext = paste0(path_tempdir_ptP, "\\p1_p2"),
+    filename_without_ext = file.path(path_tempdir_ptP, "p1_p2"),
     width = 140 # tailored width
   )
 ```
@@ -72,7 +74,7 @@ fs::dir_create(path_tempdir_pts)
 
 p1 |> 
   save_plot_ptP(
-    filename_without_ext = paste0(path_tempdir_pts, "\\p1")
+    filename_without_ext = file.path(path_tempdir_pts, "p1")
   )
 
 p2 <- p1 |> 
@@ -80,7 +82,7 @@ p2 <- p1 |>
 
 patchwork::wrap_plots(p1, p2) |> 
   save_plot_pts(
-    filename_without_ext = paste0(path_tempdir_pts, "\\p1_p2"),
+    filename_without_ext = file.path(path_tempdir_pts, "p1_p2"),
     width = 140 # tailored width
   )
 ```
@@ -93,7 +95,7 @@ fs::dir_create(path_tempdir_ptsP)
 
 p1 |> 
   save_plot_ptsP(
-    filename_without_ext = paste0(path_tempdir_ptsP, "\\p1")
+    filename_without_ext = file.path(path_tempdir_ptsP, "p1")
   )
 
 p2 <- p1 |> 
@@ -101,7 +103,7 @@ p2 <- p1 |>
 
 patchwork::wrap_plots(p1, p2) |> 
   save_plot_ptsP(
-    filename_without_ext = paste0(path_tempdir_ptsP, "\\p1_p2"),
+    filename_without_ext = file.path(path_tempdir_ptsP, "p1_p2"),
     width = 140 # tailored width
   )
 ```

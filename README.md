@@ -39,20 +39,20 @@ p1 <- study |>
 # For `save_plot_ptP()` (i.e., in .png, .tif, and .pdf formats)
 path_tempdir_ptP <- withr::local_tempdir()
 path_tempdir_ptP
-#> [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\Rtmp2vmPul\\file5a14203b27bb"
+#> [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\RtmpcjdYFU\\file8adc7fe56fa9"
 fs::dir_create(path_tempdir_ptP)
 
 p1 |> 
   save_plot_ptP(
-    filename_without_ext = paste0(path_tempdir_ptP, "\\p1")
+    filename_without_ext = file.path(path_tempdir_ptP, "p1")
   )
-#> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1.png'
+#> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1.png'
 ```
 
 <img src="man/figures/README-ptP-1.png" alt="" width="100%" style="display: block; margin: auto;" />
 
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1.tif'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1.pdf'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1.tif'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1.pdf'
     #> Yes, saved in .png, .tif, and .pdf formats.
 
     p2 <- p1 |> 
@@ -60,35 +60,35 @@ p1 |>
 
     patchwork::wrap_plots(p1, p2) |> 
       save_plot_ptP(
-        filename_without_ext = paste0(path_tempdir_ptP, "\\p1_p2"),
+        filename_without_ext = file.path(path_tempdir_ptP, "p1_p2"),
         width = 140 # tailored width
       )
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1_p2.png'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1_p2.png'
 
 <img src="man/figures/README-ptP-2.png" alt="" width="100%" style="display: block; margin: auto;" />
 
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1_p2.tif'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1_p2.pdf'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1_p2.tif'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1_p2.pdf'
     #> Yes, saved in .png, .tif, and .pdf formats.
 
 ``` r
 # For `save_plot_pts()` (i.e., in .png, .tif, and .svg formats)
 path_tempdir_pts <- withr::local_tempdir()
 path_tempdir_pts
-#> [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\Rtmp2vmPul\\file5a1426254748"
+#> [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\RtmpcjdYFU\\file8adc49e13e8e"
 fs::dir_create(path_tempdir_pts)
 
 p1 |> 
   save_plot_ptP(
-    filename_without_ext = paste0(path_tempdir_pts, "\\p1")
+    filename_without_ext = file.path(path_tempdir_pts, "p1")
   )
-#> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1.png'
+#> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1.png'
 ```
 
 <img src="man/figures/README-pts-1.png" alt="" width="100%" style="display: block; margin: auto;" />
 
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1.tif'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1.pdf'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1.tif'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1.pdf'
     #> Yes, saved in .png, .tif, and .pdf formats.
 
     p2 <- p1 |> 
@@ -96,36 +96,36 @@ p1 |>
 
     patchwork::wrap_plots(p1, p2) |> 
       save_plot_pts(
-        filename_without_ext = paste0(path_tempdir_pts, "\\p1_p2"),
+        filename_without_ext = file.path(path_tempdir_pts, "p1_p2"),
         width = 140 # tailored width
       )
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1_p2.png'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1_p2.png'
 
 <img src="man/figures/README-pts-2.png" alt="" width="100%" style="display: block; margin: auto;" />
 
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1_p2.tif'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1_p2.svg'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1_p2.tif'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1_p2.svg'
     #> Yes, saved in .png, .tif, and .svg formats.
 
 ``` r
 # For `save_plot_ptsP()` (i.e., in .png, .tif, .svg, and .pdf formats)
 path_tempdir_ptsP <- withr::local_tempdir()
 path_tempdir_ptsP
-#> [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\Rtmp2vmPul\\file5a14116c7bf9"
+#> [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\RtmpcjdYFU\\file8adc438b2e43"
 fs::dir_create(path_tempdir_ptsP)
 
 p1 |> 
   save_plot_ptsP(
-    filename_without_ext = paste0(path_tempdir_ptsP, "\\p1")
+    filename_without_ext = file.path(path_tempdir_ptsP, "p1")
   )
-#> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.png'
+#> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.png'
 ```
 
 <img src="man/figures/README-ptsP-1.png" alt="" width="100%" style="display: block; margin: auto;" />
 
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.tif'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.svg'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.pdf'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.tif'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.svg'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.pdf'
     #> Yes, saved in .png, .tif, .svg, and .pdf formats.
 
     p2 <- p1 |> 
@@ -133,14 +133,14 @@ p1 |>
 
     patchwork::wrap_plots(p1, p2) |> 
       save_plot_ptsP(
-        filename_without_ext = paste0(path_tempdir_ptsP, "\\p1_p2"),
+        filename_without_ext = file.path(path_tempdir_ptsP, "p1_p2"),
         width = 140 # tailored width
       )
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.png'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.png'
 
 <img src="man/figures/README-ptsP-2.png" alt="" width="100%" style="display: block; margin: auto;" />
 
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.tif'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.svg'
-    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.pdf'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.tif'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.svg'
+    #> ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.pdf'
     #> Yes, saved in .png, .tif, .svg, and .pdf formats.
