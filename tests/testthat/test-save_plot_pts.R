@@ -7,7 +7,7 @@ test_that("save_plot_pts works", {
     tidyplots::add_data_points_beeswarm() |>
     tidyplots::add_title(title = "p1")
 
-  path_tempfile <- paste0(path_tempdir, "\\p1")
+  path_tempfile <- file.path(path_tempdir, "p1")
   p1 |>
     save_plot_pts(path_tempfile)
 

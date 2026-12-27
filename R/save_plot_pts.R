@@ -19,10 +19,10 @@
 #'   add_title(title = "p1")
 #'
 #' path_tempdir <- withr::local_tempdir()
-#' path_tempdir
+#' fs::dir_create(path_tempdir)
 #' 
 #' p1 |>
-#'   save_plot_pts(filename_without_ext = paste0(path_tempdir, "\\p1"))
+#'   save_plot_pts(filename_without_ext = file.path(path_tempdir, "p1"))
 #'
 #' p2 <- p1 |>
 #'   tidyplots::adjust_title(title = "p2")
@@ -30,7 +30,7 @@
 #' # install.packages("patchwork")
 #' patchwork::wrap_plots(p1, p2) |>
 #'   save_plot_pts(
-#'     filename_without_ext = paste0(path_tempdir, "\\p1_p2"), 
+#'     filename_without_ext = file.path(path_tempdir, "p1_p2"), 
 #'     width = 140 # tailored width
 #'   )
 save_plot_pts <- function(
