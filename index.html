@@ -79,17 +79,17 @@
 <span><span class="co"># For `save_plot_ptP()` (i.e., in .png, .tif, and .pdf formats)</span></span>
 <span><span class="va">path_tempdir_ptP</span> <span class="op">&lt;-</span> <span class="fu">withr</span><span class="fu">::</span><span class="fu"><a href="https://withr.r-lib.org/reference/with_tempfile.html" class="external-link">local_tempdir</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="va">path_tempdir_ptP</span></span>
-<span><span class="co">#&gt; [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\Rtmp2vmPul\\file5a14203b27bb"</span></span>
+<span><span class="co">#&gt; [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\RtmpcjdYFU\\file8adc7fe56fa9"</span></span>
 <span><span class="fu">fs</span><span class="fu">::</span><span class="fu"><a href="https://fs.r-lib.org/reference/create.html" class="external-link">dir_create</a></span><span class="op">(</span><span class="va">path_tempdir_ptP</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">p1</span> <span class="op">|&gt;</span> </span>
 <span>  <span class="fu"><a href="reference/save_plot_ptP.html">save_plot_ptP</a></span><span class="op">(</span></span>
-<span>    filename_without_ext <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="va">path_tempdir_ptP</span>, <span class="st">"\\p1"</span><span class="op">)</span></span>
+<span>    filename_without_ext <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="va">path_tempdir_ptP</span>, <span class="st">"p1"</span><span class="op">)</span></span>
 <span>  <span class="op">)</span></span>
-<span><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1.png'</span></span></code></pre></div>
+<span><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1.png'</span></span></code></pre></div>
 <p><img src="reference/figures/README-ptP-1.png" alt="" width="100%" style="display: block; margin: auto;"></p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1.tif'</span></span>
-<span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1.pdf'</span></span>
+<div class="sourceCode" id="cb3"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1.tif'</span></span>
+<span id="cb3-2"><a href="#cb3-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1.pdf'</span></span>
 <span id="cb3-3"><a href="#cb3-3" tabindex="-1"></a><span class="co">#&gt; Yes, saved in .png, .tif, and .pdf formats.</span></span>
 <span id="cb3-4"><a href="#cb3-4" tabindex="-1"></a></span>
 <span id="cb3-5"><a href="#cb3-5" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> p1 <span class="sc">|&gt;</span> </span>
@@ -97,29 +97,29 @@
 <span id="cb3-7"><a href="#cb3-7" tabindex="-1"></a></span>
 <span id="cb3-8"><a href="#cb3-8" tabindex="-1"></a>patchwork<span class="sc">::</span><span class="fu">wrap_plots</span>(p1, p2) <span class="sc">|&gt;</span> </span>
 <span id="cb3-9"><a href="#cb3-9" tabindex="-1"></a>  <span class="fu">save_plot_ptP</span>(</span>
-<span id="cb3-10"><a href="#cb3-10" tabindex="-1"></a>    <span class="at">filename_without_ext =</span> <span class="fu">paste0</span>(path_tempdir_ptP, <span class="st">"</span><span class="sc">\\</span><span class="st">p1_p2"</span>),</span>
+<span id="cb3-10"><a href="#cb3-10" tabindex="-1"></a>    <span class="at">filename_without_ext =</span> <span class="fu">file.path</span>(path_tempdir_ptP, <span class="st">"p1_p2"</span>),</span>
 <span id="cb3-11"><a href="#cb3-11" tabindex="-1"></a>    <span class="at">width =</span> <span class="dv">140</span> <span class="co"># tailored width</span></span>
 <span id="cb3-12"><a href="#cb3-12" tabindex="-1"></a>  )</span>
-<span id="cb3-13"><a href="#cb3-13" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1_p2.png'</span></span></code></pre></div>
+<span id="cb3-13"><a href="#cb3-13" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1_p2.png'</span></span></code></pre></div>
 <p><img src="reference/figures/README-ptP-2.png" alt="" width="100%" style="display: block; margin: auto;"></p>
-<div class="sourceCode" id="cb4"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1_p2.tif'</span></span>
-<span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14203b27bb\p1_p2.pdf'</span></span>
+<div class="sourceCode" id="cb4"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1_p2.tif'</span></span>
+<span id="cb4-2"><a href="#cb4-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc7fe56fa9/p1_p2.pdf'</span></span>
 <span id="cb4-3"><a href="#cb4-3" tabindex="-1"></a><span class="co">#&gt; Yes, saved in .png, .tif, and .pdf formats.</span></span></code></pre></div>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># For `save_plot_pts()` (i.e., in .png, .tif, and .svg formats)</span></span>
 <span><span class="va">path_tempdir_pts</span> <span class="op">&lt;-</span> <span class="fu">withr</span><span class="fu">::</span><span class="fu"><a href="https://withr.r-lib.org/reference/with_tempfile.html" class="external-link">local_tempdir</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="va">path_tempdir_pts</span></span>
-<span><span class="co">#&gt; [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\Rtmp2vmPul\\file5a1426254748"</span></span>
+<span><span class="co">#&gt; [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\RtmpcjdYFU\\file8adc49e13e8e"</span></span>
 <span><span class="fu">fs</span><span class="fu">::</span><span class="fu"><a href="https://fs.r-lib.org/reference/create.html" class="external-link">dir_create</a></span><span class="op">(</span><span class="va">path_tempdir_pts</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">p1</span> <span class="op">|&gt;</span> </span>
 <span>  <span class="fu"><a href="reference/save_plot_ptP.html">save_plot_ptP</a></span><span class="op">(</span></span>
-<span>    filename_without_ext <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="va">path_tempdir_pts</span>, <span class="st">"\\p1"</span><span class="op">)</span></span>
+<span>    filename_without_ext <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="va">path_tempdir_pts</span>, <span class="st">"p1"</span><span class="op">)</span></span>
 <span>  <span class="op">)</span></span>
-<span><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1.png'</span></span></code></pre></div>
+<span><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1.png'</span></span></code></pre></div>
 <p><img src="reference/figures/README-pts-1.png" alt="" width="100%" style="display: block; margin: auto;"></p>
-<div class="sourceCode" id="cb6"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1.tif'</span></span>
-<span id="cb6-2"><a href="#cb6-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1.pdf'</span></span>
+<div class="sourceCode" id="cb6"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1.tif'</span></span>
+<span id="cb6-2"><a href="#cb6-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1.pdf'</span></span>
 <span id="cb6-3"><a href="#cb6-3" tabindex="-1"></a><span class="co">#&gt; Yes, saved in .png, .tif, and .pdf formats.</span></span>
 <span id="cb6-4"><a href="#cb6-4" tabindex="-1"></a></span>
 <span id="cb6-5"><a href="#cb6-5" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> p1 <span class="sc">|&gt;</span> </span>
@@ -127,30 +127,30 @@
 <span id="cb6-7"><a href="#cb6-7" tabindex="-1"></a></span>
 <span id="cb6-8"><a href="#cb6-8" tabindex="-1"></a>patchwork<span class="sc">::</span><span class="fu">wrap_plots</span>(p1, p2) <span class="sc">|&gt;</span> </span>
 <span id="cb6-9"><a href="#cb6-9" tabindex="-1"></a>  <span class="fu">save_plot_pts</span>(</span>
-<span id="cb6-10"><a href="#cb6-10" tabindex="-1"></a>    <span class="at">filename_without_ext =</span> <span class="fu">paste0</span>(path_tempdir_pts, <span class="st">"</span><span class="sc">\\</span><span class="st">p1_p2"</span>),</span>
+<span id="cb6-10"><a href="#cb6-10" tabindex="-1"></a>    <span class="at">filename_without_ext =</span> <span class="fu">file.path</span>(path_tempdir_pts, <span class="st">"p1_p2"</span>),</span>
 <span id="cb6-11"><a href="#cb6-11" tabindex="-1"></a>    <span class="at">width =</span> <span class="dv">140</span> <span class="co"># tailored width</span></span>
 <span id="cb6-12"><a href="#cb6-12" tabindex="-1"></a>  )</span>
-<span id="cb6-13"><a href="#cb6-13" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1_p2.png'</span></span></code></pre></div>
+<span id="cb6-13"><a href="#cb6-13" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1_p2.png'</span></span></code></pre></div>
 <p><img src="reference/figures/README-pts-2.png" alt="" width="100%" style="display: block; margin: auto;"></p>
-<div class="sourceCode" id="cb7"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1_p2.tif'</span></span>
-<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a1426254748\p1_p2.svg'</span></span>
+<div class="sourceCode" id="cb7"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1_p2.tif'</span></span>
+<span id="cb7-2"><a href="#cb7-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc49e13e8e/p1_p2.svg'</span></span>
 <span id="cb7-3"><a href="#cb7-3" tabindex="-1"></a><span class="co">#&gt; Yes, saved in .png, .tif, and .svg formats.</span></span></code></pre></div>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># For `save_plot_ptsP()` (i.e., in .png, .tif, .svg, and .pdf formats)</span></span>
 <span><span class="va">path_tempdir_ptsP</span> <span class="op">&lt;-</span> <span class="fu">withr</span><span class="fu">::</span><span class="fu"><a href="https://withr.r-lib.org/reference/with_tempfile.html" class="external-link">local_tempdir</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="va">path_tempdir_ptsP</span></span>
-<span><span class="co">#&gt; [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\Rtmp2vmPul\\file5a14116c7bf9"</span></span>
+<span><span class="co">#&gt; [1] "C:\\Users\\kang_w\\AppData\\Local\\Temp\\RtmpcjdYFU\\file8adc438b2e43"</span></span>
 <span><span class="fu">fs</span><span class="fu">::</span><span class="fu"><a href="https://fs.r-lib.org/reference/create.html" class="external-link">dir_create</a></span><span class="op">(</span><span class="va">path_tempdir_ptsP</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">p1</span> <span class="op">|&gt;</span> </span>
 <span>  <span class="fu"><a href="reference/save_plot_ptsP.html">save_plot_ptsP</a></span><span class="op">(</span></span>
-<span>    filename_without_ext <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/paste.html" class="external-link">paste0</a></span><span class="op">(</span><span class="va">path_tempdir_ptsP</span>, <span class="st">"\\p1"</span><span class="op">)</span></span>
+<span>    filename_without_ext <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="va">path_tempdir_ptsP</span>, <span class="st">"p1"</span><span class="op">)</span></span>
 <span>  <span class="op">)</span></span>
-<span><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.png'</span></span></code></pre></div>
+<span><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.png'</span></span></code></pre></div>
 <p><img src="reference/figures/README-ptsP-1.png" alt="" width="100%" style="display: block; margin: auto;"></p>
-<div class="sourceCode" id="cb9"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.tif'</span></span>
-<span id="cb9-2"><a href="#cb9-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.svg'</span></span>
-<span id="cb9-3"><a href="#cb9-3" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1.pdf'</span></span>
+<div class="sourceCode" id="cb9"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.tif'</span></span>
+<span id="cb9-2"><a href="#cb9-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.svg'</span></span>
+<span id="cb9-3"><a href="#cb9-3" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1.pdf'</span></span>
 <span id="cb9-4"><a href="#cb9-4" tabindex="-1"></a><span class="co">#&gt; Yes, saved in .png, .tif, .svg, and .pdf formats.</span></span>
 <span id="cb9-5"><a href="#cb9-5" tabindex="-1"></a></span>
 <span id="cb9-6"><a href="#cb9-6" tabindex="-1"></a>p2 <span class="ot">&lt;-</span> p1 <span class="sc">|&gt;</span> </span>
@@ -158,14 +158,14 @@
 <span id="cb9-8"><a href="#cb9-8" tabindex="-1"></a></span>
 <span id="cb9-9"><a href="#cb9-9" tabindex="-1"></a>patchwork<span class="sc">::</span><span class="fu">wrap_plots</span>(p1, p2) <span class="sc">|&gt;</span> </span>
 <span id="cb9-10"><a href="#cb9-10" tabindex="-1"></a>  <span class="fu">save_plot_ptsP</span>(</span>
-<span id="cb9-11"><a href="#cb9-11" tabindex="-1"></a>    <span class="at">filename_without_ext =</span> <span class="fu">paste0</span>(path_tempdir_ptsP, <span class="st">"</span><span class="sc">\\</span><span class="st">p1_p2"</span>),</span>
+<span id="cb9-11"><a href="#cb9-11" tabindex="-1"></a>    <span class="at">filename_without_ext =</span> <span class="fu">file.path</span>(path_tempdir_ptsP, <span class="st">"p1_p2"</span>),</span>
 <span id="cb9-12"><a href="#cb9-12" tabindex="-1"></a>    <span class="at">width =</span> <span class="dv">140</span> <span class="co"># tailored width</span></span>
 <span id="cb9-13"><a href="#cb9-13" tabindex="-1"></a>  )</span>
-<span id="cb9-14"><a href="#cb9-14" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.png'</span></span></code></pre></div>
+<span id="cb9-14"><a href="#cb9-14" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.png'</span></span></code></pre></div>
 <p><img src="reference/figures/README-ptsP-2.png" alt="" width="100%" style="display: block; margin: auto;"></p>
-<div class="sourceCode" id="cb10"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.tif'</span></span>
-<span id="cb10-2"><a href="#cb10-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.svg'</span></span>
-<span id="cb10-3"><a href="#cb10-3" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\Rtmp2vmPul\file5a14116c7bf9\p1_p2.pdf'</span></span>
+<div class="sourceCode" id="cb10"><pre class="sourceCode R"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.tif'</span></span>
+<span id="cb10-2"><a href="#cb10-2" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.svg'</span></span>
+<span id="cb10-3"><a href="#cb10-3" tabindex="-1"></a><span class="co">#&gt; ✔ save_plot: saved to 'C:\Users\kang_w\AppData\Local\Temp\RtmpcjdYFU\file8adc438b2e43/p1_p2.pdf'</span></span>
 <span id="cb10-4"><a href="#cb10-4" tabindex="-1"></a><span class="co">#&gt; Yes, saved in .png, .tif, .svg, and .pdf formats.</span></span></code></pre></div>
 </div>
 </div>
