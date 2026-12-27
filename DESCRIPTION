@@ -1,0 +1,19 @@
+Package: savetidyone
+Title: Save tidyplot object in multiple file/figure formats conveniently
+Version: 0.0.0.9000
+Authors@R: 
+    person("Kang", "Wu", , "wu__kang@126.com", role = c("aut", "cre"))
+Description: Save tidyplot object in both bitmaps (composed of individual pixels, in .png and .tif formats here) and vector images (in .svg and/or .pdf formats here). The format of .png could be used for presentation and website (file size is small);  The formats of .tif, .svg, and .pdf could be used for journals.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Imports: 
+    fs,
+    tidyplots
+Suggests: 
+    patchwork,
+    svglite,
+    testthat (>= 3.0.0),
+    withr
+Config/testthat/edition: 3

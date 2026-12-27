@@ -1,0 +1,18 @@
+test_that("save_plot_ptP works", {
+  path_tempdir <- withr::local_tempdir()
+  fs::dir_create(path_tempdir)
+
+  p1 <- tidyplots::study |>
+    tidyplots::tidyplot(x = treatment, y = score) |>
+    tidyplots::add_data_points_beeswarm() |>
+    tidyplots::add_title(title = "p1")
+
+  path_tempfile <- paste0(path_tempdir, "\\p1")
+  p1 |>
+    save_plot_ptP(path_tempfile)
+
+  tempfile_ls <- fs::dir_ls(path_tempdir, regexp = ".p1.") |>
+    basename()
+
+  expect_setequal(tempfile_ls, c("p1.png", "p1.tif", "p1.pdf"))
+})
