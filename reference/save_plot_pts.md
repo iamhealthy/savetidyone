@@ -65,10 +65,10 @@ fs::dir_create(path_tempdir)
 
 p1 |>
   save_plot_pts(filename_without_ext = file.path(path_tempdir, "p1"))
-#> ✔ save_plot: saved to /tmp/Rtmpd7YfUY/file18cc2ec92f49/p1.png
+#> ✔ save_plot: saved to /tmp/Rtmp3DRawy/file19c64898f5bd/p1.png
 
-#> ✔ save_plot: saved to /tmp/Rtmpd7YfUY/file18cc2ec92f49/p1.tif
-#> ✔ save_plot: saved to /tmp/Rtmpd7YfUY/file18cc2ec92f49/p1.svg
+#> ✔ save_plot: saved to /tmp/Rtmp3DRawy/file19c64898f5bd/p1.tif
+#> ✔ save_plot: saved to /tmp/Rtmp3DRawy/file19c64898f5bd/p1.svg
 #> Yes, saved in .png, .tif, and .svg formats.
 
 p2 <- p1 |>
@@ -80,9 +80,9 @@ patchwork::wrap_plots(p1, p2) |>
     filename_without_ext = file.path(path_tempdir, "p1_p2"), 
     width = 140 # tailored width
   )
-#> ✔ save_plot: saved to /tmp/Rtmpd7YfUY/file18cc2ec92f49/p1_p2.png
+#> ✔ save_plot: saved to /tmp/Rtmp3DRawy/file19c64898f5bd/p1_p2.png
 
-#> ✔ save_plot: saved to /tmp/Rtmpd7YfUY/file18cc2ec92f49/p1_p2.tif
-#> ✔ save_plot: saved to /tmp/Rtmpd7YfUY/file18cc2ec92f49/p1_p2.svg
+#> ✔ save_plot: saved to /tmp/Rtmp3DRawy/file19c64898f5bd/p1_p2.tif
+#> ✔ save_plot: saved to /tmp/Rtmp3DRawy/file19c64898f5bd/p1_p2.svg
 #> Yes, saved in .png, .tif, and .svg formats.
 ```
